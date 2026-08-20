@@ -370,7 +370,7 @@ Finally, original and reconstructed images are displayed side by side.
 ┌───────────────────────────────────────────┐
 │             Original Images               │
 ├───────────────────────────────────────────┤
-│             Reconstructed Images           │
+│             Reconstructed Images          │
 └───────────────────────────────────────────┘
 ```
 
@@ -533,7 +533,7 @@ to evaluate reconstruction quality.
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/mnist-deep-autoencoder.git
+git clone https://github.com/mayanksinharay/mnist-deep-autoencoder.git
 cd mnist-deep-autoencoder
 ```
 
